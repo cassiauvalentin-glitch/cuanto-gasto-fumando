@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>¿Cuánto gastas fumando? Calculadora gratis del gasto en cigarrillos · Respira Libre</title>
+<meta name="description" content="Pon cuántos cigarrillos fumas al día y cuánto cuesta la cajetilla: te dice cuánto gastas por mes, por año y en 10 años, y en cuántos días pagas lo que quieres con lo que dejas de gastar. Gratis, sin registrarte.">
+<meta property="og:title" content="¿Cuánto gastas fumando? Calculadora gratis">
+<meta property="og:description" content="Cigarrillos al día + precio de la cajetilla = lo que se va por mes, por año y en 10 años. Gratis, sin registrarte.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://cassiauvalentin-glitch.github.io/cuanto-gasto-fumando/">
+<meta property="og:image" content="https://cassiauvalentin-glitch.github.io/cuanto-gasto-fumando/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="es_LA">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://cassiauvalentin-glitch.github.io/cuanto-gasto-fumando/">
+<link rel="icon" href="apple-touch-icon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="theme-color" content="#0F766E">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"WebApplication","name":"¿Cuánto gastas fumando? Calculadora gratis","url":"https://cassiauvalentin-glitch.github.io/cuanto-gasto-fumando/","applicationCategory":"FinanceApplication","operatingSystem":"Cualquiera","inLanguage":"es","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}},
+{"@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"¿Cómo calculo cuánto gasto en cigarrillos?","acceptedAnswer":{"@type":"Answer","text":"Divide el precio de la cajetilla por los cigarrillos que trae y multiplícalo por los cigarrillos que fumas al día. Eso es lo que gastas por día; por 365 es lo que gastas en un año."}},
+{"@type":"Question","name":"¿Sirve para cualquier país?","acceptedAnswer":{"@type":"Answer","text":"Sí. Pones el precio en tu moneda y eliges el símbolo. La calculadora no guarda ni envía tus datos."}}
+]}]}
+</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:#F0FAF8;color:#12312D;line-height:1.45}
+.wrap{max-width:560px;margin:0 auto;padding:18px 16px 40px}
+.brand{font-size:12px;letter-spacing:.12em;font-weight:800;color:#0F766E;text-align:center;margin:6px 0 10px}
+h1{font-size:27px;line-height:1.15;text-align:center;margin-bottom:8px}
+.sub{text-align:center;font-size:15px;color:#4b6b66;margin-bottom:18px}
+.card{background:#fff;border:1px solid #cfe9e4;border-radius:16px;padding:16px;margin-bottom:14px;box-shadow:0 2px 8px rgba(18,49,45,.05)}
+.card h2{font-size:17px;margin-bottom:4px}
+.help{font-size:13px;color:#4b6b66;margin-bottom:10px}
+.row{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:9px 0;border-top:1px dashed #dcefeb}
+.row:first-of-type{border-top:0}
+.lab{font-size:15px;flex:1}
+.lab small{display:block;color:#6b8883;font-size:12px}
+.inp{display:flex;align-items:center;border:1.5px solid #b9dcd5;border-radius:10px;background:#fff;width:140px;flex:none}
+.inp:focus-within{border-color:#0F766E}
+.inp input,.inp select{border:0;outline:0;width:100%;padding:10px;font-size:16px;background:transparent;color:#12312D}
+.inp select{padding-right:4px}
+.res{background:#12312D;color:#EFFAF7;border:0}
+.res h2{color:#7EE0CF}
+.big{font-size:36px;font-weight:800;color:#fff;margin:2px 0}
+.line{display:flex;justify-content:space-between;gap:10px;font-size:15px;padding:7px 0;border-top:1px solid rgba(239,250,247,.15)}
+.line:first-of-type{border-top:0}
+.line b{color:#7EE0CF;white-space:nowrap}
+.note{font-size:12px;color:#c9e6e0;margin-top:8px}
+.falta{font-size:14px;color:#7EE0CF}
+.meta-out{margin-top:10px;font-size:16px;font-weight:700;color:#0F766E}
+.cta{display:block;text-align:center;background:#0F766E;color:#fff;text-decoration:none;font-weight:800;font-size:17px;border-radius:999px;padding:15px 18px;margin:12px 0 6px;box-shadow:0 6px 16px rgba(15,118,110,.3)}
+.share{display:block;width:100%;text-align:center;background:#25D366;color:#fff;border:0;border-radius:999px;padding:13px 16px;font-weight:800;font-size:16px;cursor:pointer;text-decoration:none}
+ul.inc{list-style:none;margin:8px 0 4px}
+ul.inc li{padding:5px 0 5px 24px;position:relative;font-size:14px}
+ul.inc li:before{content:"✔";position:absolute;left:0;color:#0F766E;font-weight:800}
+details{background:#fff;border:1px solid #cfe9e4;border-radius:12px;padding:12px 14px;margin:8px 0}
+summary{font-weight:700;cursor:pointer}
+details p{margin-top:8px;font-size:14px}
+.foot{font-size:12px;color:#6b8883;text-align:center;margin-top:22px}
+.hide{display:none}
+</style>
+</head>
+<body>
+<div class="wrap">
+<p class="brand">RESPIRA LIBRE · CALCULADORA GRATIS</p>
+<h1>¿Cuánto gastas fumando?</h1>
+<p class="sub">Dos datos y te digo cuánto se va por mes, por año y en 10 años. Sirve en cualquier país y no guarda tus datos.</p>
+
+<div class="card">
+<h2>1. Tu consumo</h2>
+<p class="help">Pon lo que fumas en un día normal y lo que pagas hoy por la cajetilla.</p>
+<div class="row"><div class="lab">Cigarrillos al día</div><div class="inp"><input inputmode="decimal" id="dia" placeholder="0"></div></div>
+<div class="row"><div class="lab">Precio de la cajetilla<small>en tu moneda</small></div><div class="inp"><input inputmode="decimal" id="precio" placeholder="0"></div></div>
+<div class="row"><div class="lab">Cigarrillos por cajetilla</div><div class="inp"><input inputmode="numeric" id="porcaja" value="20"></div></div>
+<div class="row"><div class="lab">Moneda</div><div class="inp"><select id="mon"><option>$</option><option>US$</option><option>€</option><option>S/</option><option>Q</option><option>₡</option><option>Bs</option><option>Gs</option></select></div></div>
+</div>
+
+<div class="card res" id="res">
+<h2>Lo que gastas fumando</h2>
+<p class="falta" id="falta">Completa los cigarrillos al día y el precio de la cajetilla.</p>
+<div id="out" class="hide">
+<p style="font-size:14px;color:#c9e6e0">En un año:</p>
+<p class="big" id="anio">0</p>
+<div class="line"><span>Por día</span><b id="d">0</b></div>
+<div class="line"><span>Por semana</span><b id="s">0</b></div>
+<div class="line"><span>Por mes</span><b id="m">0</b></div>
+<div class="line"><span>En 5 años</span><b id="a5">0</b></div>
+<div class="line"><span>En 10 años</span><b id="a10">0</b></div>
+<div class="line"><span>Cigarrillos en un año</span><b id="cig">0</b></div>
+<p class="note">A precios de hoy. Si la cajetilla sube, el gasto real es más alto.</p>
+</div>
+</div>
+
+<div class="card">
+<h2>2. ¿Qué harías con esa plata?</h2>
+<p class="help">Pon algo que quieras (un viaje, una bici, un regalo) y lo que cuesta. Te digo en cuántos días lo pagas con lo que dejas de gastar.</p>
+<div class="row"><div class="lab">Lo que quiero</div><div class="inp"><input id="meta" placeholder="un viaje"></div></div>
+<div class="row"><div class="lab">Cuánto cuesta</div><div class="inp"><input inputmode="decimal" id="metap" placeholder="0"></div></div>
+<p class="meta-out" id="metaout"></p>
+</div>
+
+<a class="share" id="wa" href="#" target="_blank" rel="noopener">Compartir mi resultado por WhatsApp</a>
+
+<div class="card" style="margin-top:16px">
+<h2>¿Lo quieres dejar? Hazlo con un plan</h2>
+<p class="help" style="font-size:14px;color:#12312D">Respira Libre es un método de 21 días para dejar de fumar sin pelear con cada antojo:</p>
+<ul class="inc">
+<li>Descubres qué momentos te disparan las ganas (el café, después de comer, el auto) y los desarmas uno por uno.</li>
+<li>Una técnica simple para atravesar cada ola de ganas.</li>
+<li>Plan del Día D, planilla de disparadores y tarjetas de emergencia para el celular.</li>
+<li>Qué hacer si tienes un desliz, sin volver a empezar de cero.</li>
+</ul>
+<a class="cta" href="https://respiralibre.impultienda.ar/?utm_source=calculadora-gasto&amp;utm_medium=herramienta-gratis&amp;utm_campaign=gasto-fumando">Ver el método de 21 días →</a>
+<p class="help" style="text-align:center">Guía en PDF · pago único de US$&nbsp;9.90 · descarga inmediata · garantía de 30 días</p>
+</div>
+
+<h2 style="font-size:19px;margin:22px 0 6px">Preguntas frecuentes</h2>
+<details><summary>¿Cómo calculo cuánto gasto en cigarrillos?</summary><p>Divide el precio de la cajetilla por los cigarrillos que trae y multiplícalo por los que fumas al día. Eso es lo que gastas por día; por 365, lo que gastas en un año. La calculadora hace la cuenta por ti.</p></details>
+<details><summary>¿Sirve para cualquier país?</summary><p>Sí. Pones el precio en tu moneda y eliges el símbolo. Funciona igual en Argentina, México, Colombia, Perú, Chile, España o donde vivas.</p></details>
+<details><summary>¿Guardan mis datos?</summary><p>No. Todo queda en tu celular: no hay registro y no se envía nada.</p></details>
+
+<p class="foot">Respira Libre · Esta calculadora solo hace cuentas con los números que pones; no es consejo médico. Si necesitas ayuda para dejar de fumar, habla con un profesional de la salud.</p>
+</div>
+<script>
+const $=id=>document.getElementById(id);
+const K='rl-gasto';
+const campos=['dia','precio','porcaja','mon','meta','metap'];
+try{const g=JSON.parse(localStorage.getItem(K)||'{}');campos.forEach(c=>{if(g[c]!=null&&g[c]!=='')$(c).value=g[c]})}catch(e){}
+const num=v=>{v=String(v||'').trim().replace(/\s/g,'');if(/,\d{1,2}$/.test(v))v=v.replace(/\./g,'').replace(',','.');else v=v.replace(/[.,](?=\d{3}(\D|$))/g,'').replace(',','.');const n=parseFloat(v);return isFinite(n)&&n>0?n:0};
+const fmt=(n,m)=>{const dec=n<100?2:0;return m+' '+n.toLocaleString('es-AR',{minimumFractionDigits:dec,maximumFractionDigits:dec})};
+function calc(){
+  const o={};campos.forEach(c=>o[c]=$(c).value);try{localStorage.setItem(K,JSON.stringify(o))}catch(e){}
+  const dia=num(o.dia),precio=num(o.precio),pc=num(o.porcaja)||20,m=o.mon;
+  const ok=dia>0&&precio>0;
+  $('falta').classList.toggle('hide',ok);$('out').classList.toggle('hide',!ok);
+  let msg='';
+  if(ok){
+    const d=dia*precio/pc;
+    $('d').textContent=fmt(d,m);$('s').textContent=fmt(d*7,m);$('m').textContent=fmt(d*365/12,m);
+    $('anio').textContent=fmt(d*365,m);$('a5').textContent=fmt(d*365*5,m);$('a10').textContent=fmt(d*3652,m);
+    $('cig').textContent=Math.round(dia*365).toLocaleString('es-AR');
+    const mp=num(o.metap);const que=(o.meta||'').trim()||'eso';
+    if(mp>0){const dias=Math.ceil(mp/d);$('metaout').textContent=dias<=1?'Lo pagas en 1 día sin fumar.':`Pagas ${que} en ${dias.toLocaleString('es-AR')} días sin fumar${dias>60?` (unos ${Math.round(dias/30.4)} meses)`:''}.`}else $('metaout').textContent='';
+    msg=`Hice la cuenta: fumando ${dia} cigarrillos al día gasto ${fmt(d*365,m)} por año y ${fmt(d*3652,m)} en 10 años. Haz la tuya gratis:`;
+  }else{$('metaout').textContent='';msg='¿Cuánto gastas fumando? Esta calculadora gratis te lo dice en 10 segundos:';}
+  $('wa').href='https://wa.me/?text='+encodeURIComponent(msg+' https://cassiauvalentin-glitch.github.io/cuanto-gasto-fumando/');
+}
+campos.forEach(c=>{$(c).addEventListener('input',calc);$(c).addEventListener('change',calc)});
+calc();
+</script>
+</body>
+</html>
